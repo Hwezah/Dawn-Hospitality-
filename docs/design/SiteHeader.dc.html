@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<header style="background:rgba(1,15,3,0.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(223,179,111,0.18);position:relative;z-index:2">
+  <div style="max-width:1240px;margin:0 auto;padding:16px clamp(20px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="Dawn Hospitality.dc.html" style="display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none">
+      <img src="assets/dawn-mark.png" alt="Dawn Hospitality" style="height:34px;width:auto;display:block;flex-shrink:0">
+      <span style="font-family:Poppins,sans-serif;font-size:clamp(12px,3.4vw,15px);letter-spacing:clamp(2px,0.9vw,6px);color:#fff;font-weight:400;white-space:nowrap">DAWN HOSPITALITY</span>
+    </a>
+    <nav style="display:flex;align-items:center;gap:clamp(16px,2.5vw,36px);justify-content:flex-end;flex-shrink:0;font-family:Poppins,sans-serif">
+      <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+        <div style="display:flex;gap:clamp(16px,2.5vw,36px);font-size:13px;letter-spacing:0.04em">
+          <sc-for list="{{ links }}" as="l" hint-placeholder-count="4">
+            <a href="{{ l.href }}" style="{{ l.style }}" style-hover="color:#dfb36f">{{ l.label }}</a>
+          </sc-for>
+        </div>
+        <a href="Contact.dc.html" style="background:#dfb36f;color:#010f03;font-size:13px;font-weight:500;padding:11px 34px;border-radius:2px;white-space:nowrap;text-decoration:none" style-hover="background:#cd9f5f;color:#010f03">List your property</a>
+      </sc-if>
+      <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+        <button type="button" aria-label="Menu" onClick="{{ toggleMenu }}" style="width:48px;height:44px;background:transparent;border:none;padding:0;cursor:pointer;position:relative;flex-shrink:0">
+          <span style="{{ bar1 }}"></span>
+          <span style="{{ bar2 }}"></span>
+          <span style="{{ bar3 }}"></span>
+        </button>
+      </sc-if>
+    </nav>
+  </div>
+</header>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:0;z-index:1;box-sizing:border-box;background:#010f03;padding:107px clamp(20px,6vw,48px) 40px;overscroll-behavior:contain;display:flex;flex-direction:column;gap:36px;overflow-y:auto;font-family:Poppins,sans-serif">
+    <nav style="display:flex;flex-direction:column">
+      <a href="Dawn Hospitality.dc.html" style="{{ mHome }}">Home</a>
+      <sc-for list="{{ links }}" as="l" hint-placeholder-count="4">
+        <a href="{{ l.href }}" style="{{ l.mStyle }}">{{ l.label }}</a>
+      </sc-for>
+    </nav>
+    <a href="Contact.dc.html" style="background:#dfb36f;color:#010f03;font-size:14px;font-weight:500;padding:17px 24px;border-radius:2px;text-align:center;white-space:nowrap;align-self:center;width:90%;box-sizing:border-box;text-decoration:none" style-hover="background:#cd9f5f;color:#010f03">List your property</a>
+    <div style="font-size:13px;line-height:1.7;color:rgba(255,255,255,0.6);text-align:{{ ta }}">AAA Complex, First Floor<br>Bukoto–Kisaasi Road, Kampala</div>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;100%&quot;,&quot;height&quot;:&quot;67px&quot;},&quot;active&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;home&quot;,&quot;services&quot;,&quot;approach&quot;,&quot;owners&quot;,&quot;contact&quot;],&quot;default&quot;:&quot;home&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { w: window.innerWidth, menuOpen: false };
+  componentDidMount() { this.onR = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this.onR); }
+  componentDidUpdate() {
+    const lock = this.state.w <= 860 && this.state.menuOpen;
+    document.documentElement.style.overflow = lock ? 'hidden' : '';
+    document.body.style.overflow = lock ? 'hidden' : '';
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.onR); document.documentElement.style.overflow = ''; document.body.style.overflow = ''; }
+  renderVals() {
+    const active = this.props.active ?? 'home';
+    const wide = this.state.w > 860;
+    const open = !wide && this.state.menuOpen;
+    const bar = (top, extra) => ({ position: 'absolute', left: 8, width: 32, height: 1, background: '#fff', top, transition: 'transform .3s ease, opacity .2s ease', ...extra });
+    const mItem = on => ({ fontFamily: "'Cormorant Garamond',serif", fontSize: 34, color: on ? '#dfb36f' : '#fff', padding: '16px 0', borderBottom: '1px solid rgba(255,255,255,0.1)', textDecoration: 'none', textAlign: this.state.w < 600 ? 'center' : 'left' });
+    const links = [
+      ['services', 'Services', 'Services.dc.html'],
+      ['approach', 'Approach', 'Approach.dc.html'],
+      ['owners', 'For owners', 'Owners.dc.html'],
+      ['contact', 'Contact', 'Contact.dc.html']
+    ].map(([id, label, href]) => ({
+      label, href,
+      style: { color: id === active ? '#dfb36f' : 'rgba(255,255,255,0.8)', textDecoration: 'none', borderBottom: id === active ? '1px solid #dfb36f' : '1px solid transparent', paddingBottom: 4 },
+      mStyle: mItem(id === active)
+    }));
+    return {
+      wide, narrow: !wide, menuOpen: open, links,
+      mHome: mItem(active === 'home'),
+      ta: this.state.w < 600 ? 'center' : 'left',
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      bar1: open ? bar(21, { transform: 'rotate(45deg)' }) : bar(13),
+      bar2: open ? bar(21, { opacity: 0 }) : bar(21),
+      bar3: open ? bar(21, { transform: 'rotate(-45deg)' }) : bar(29)
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------
+   Design tokens — Dawn Hospitality
+   --------------------------------------------------------------- */
+@theme {
+  /* Brand colours (from the brand PDF) + supporting tones */
+  --color-ink: #010f03;
+  --color-gold: #dfb36f;
+  --color-gold-deep: #cd9f5f;
+  --color-cream: #f7f2ea;
+  --color-card: #0b1d0f;
+  --color-bronze: #8a6530;
+  --color-line: #e4dccd;
+  --color-line-cream: #d9cdb8;
+  --color-line-soft: #efe8dc;
+  --color-tag: #faf7f2;
+  --color-body: #3a463c;
+  --color-muted: #4a564c;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-poppins), Poppins, system-ui, sans-serif;
+
+  /* Breakpoints from the hand-off:
+     sm   ≥ 600px  → leaves "mobile portrait" (centred) layout
+     nav  > 860px  → inline navigation instead of the hamburger
+     deco ≥ 900px  → decorative arch outlines visible */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 600px;
+  --breakpoint-nav: 861px;
+  --breakpoint-deco: 900px;
+}
+
+/* ---------------------------------------------------------------
+   Base
+   --------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+  html,
+  body {
+    overflow-x: hidden;
+  }
+  body {
+    margin: 0;
+    background: var(--color-ink);
+    color: #fff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  em {
+    font-style: italic;
+  }
+  input,
+  textarea,
+  button {
+    font-family: inherit;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 1px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Layout utilities
+   --------------------------------------------------------------- */
+@utility shell {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 48px);
+  box-sizing: border-box;
+}
+
+/* Section label: 12px, uppercase, 0.32em tracking */
+@utility eyebrow {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+
+/* Small column / list label: 11px, uppercase, 0.24em tracking */
+@utility kicker {
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+/* Auto-fit grid helper: grid-cols-fit-[420px] */
+@utility grid-cols-fit-* {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, --value([length])), 1fr));
+}
+
+/* Arch-topped shapes (the sun / half-circle motif) */
+@utility arch {
+  border-radius: 999px 999px 0 0;
+}
+@utility arch-soft {
+  border-radius: 999px 999px 2px 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

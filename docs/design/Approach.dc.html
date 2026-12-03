@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Approach — Dawn Hospitality</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{margin:0;background:#010f03;color:#fff;font-family:Poppins,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#dfb36f;text-decoration:none}
+a:hover{color:#fff}
+</style>
+</helmet>
+
+<dc-import name="SiteHeader" active="approach" hint-size="100%,67px" style="position:sticky;top:0;z-index:20;display:block"></dc-import>
+
+<main>
+  <section data-screen-label="Approach hero" style="position:relative;overflow:hidden">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,10vw,140px) clamp(20px,4vw,48px) clamp(48px,6vw,80px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:26px">
+      <div style="width:120px;height:60px;border-radius:120px 120px 0 0;background:#dfb36f"></div>
+      <div style="font-size:12px;letter-spacing:0.32em;color:#dfb36f;text-transform:uppercase">Our approach</div>
+      <h1 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(44px,6.4vw,92px);line-height:1.02;max-width:980px;text-wrap:balance">From handover to <em style="color:#dfb36f">first booking</em>.</h1>
+      <p style="margin:0;font-size:clamp(15px,1.3vw,17px);line-height:1.75;color:rgba(255,255,255,0.78);font-weight:300;max-width:560px">A clear, four-step start — then a steady rhythm of hosting, upkeep and reporting that keeps your property performing.</p>
+    </div>
+  </section>
+
+  <section data-screen-label="Steps" style="background:#010f03">
+    <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px) clamp(72px,10vw,140px);display:flex;flex-direction:column">
+      <sc-for list="{{ steps }}" as="st" hint-placeholder-count="4">
+        <article style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px clamp(32px,6vw,96px);padding:clamp(40px,5vw,64px) 0;border-top:1px solid rgba(223,179,111,0.25);align-items:start;text-align:{{ ta }}">
+          <div style="display:flex;flex-direction:column;gap:18px;align-items:{{ ai }}">
+            <div style="width:124px;height:62px;border-radius:124px 124px 0 0;background:#dfb36f;display:flex;align-items:flex-end;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:38px;color:#010f03;padding-bottom:2px;box-sizing:border-box">{{ st.n }}</div>
+            <h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(40px,4.6vw,64px);line-height:1">{{ st.title }}</h2>
+          </div>
+          <p style="margin:0;font-size:16px;line-height:1.8;color:rgba(255,255,255,0.78);font-weight:300;text-wrap:pretty">{{ st.body }}</p>
+          <div style="display:flex;flex-direction:column;gap:10px;align-items:{{ ai }}">
+            <span style="font-size:11px;letter-spacing:0.24em;color:#dfb36f;text-transform:uppercase">You get</span>
+            <sc-for list="{{ st.out }}" as="o" hint-placeholder-count="3">
+              <span style="font-size:14px;line-height:1.6;color:#fff">{{ o }}</span>
+            </sc-for>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+  </section>
+
+  <section data-screen-label="Image" style="background:#010f03">
+    <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)">
+      <div style="position:relative;width:100%;aspect-ratio:16/7;min-height:240px;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid rgba(223,179,111,0.3);border-bottom:none">
+        <image-slot id="approach-arch" shape="rect" placeholder="Drop a photo of the team at work or a prepared property"></image-slot>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Rhythm" style="background:#f7f2ea;color:#010f03">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(72px,10vw,140px) clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:clamp(40px,5vw,64px)">
+      <div style="display:flex;flex-direction:column;gap:18px;max-width:720px;text-align:{{ ta }}">
+        <div style="font-size:12px;letter-spacing:0.32em;color:#8a6530;text-transform:uppercase">After go-live</div>
+        <h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(36px,4.4vw,58px);line-height:1.05;text-wrap:balance">A steady rhythm, so nothing is left to chance.</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,2.5vw,32px)">
+        <sc-for list="{{ rhythm }}" as="r" hint-placeholder-count="3">
+          <div style="background:#fff;border:1px solid #e4dccd;padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:20px">
+            <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;line-height:1.1;color:#010f03;text-align:{{ ta }}">{{ r.when }}</h3>
+            <div style="display:flex;flex-direction:column;border-top:1px solid #e4dccd">
+              <sc-for list="{{ r.items }}" as="i" hint-placeholder-count="3">
+                <div style="display:grid;grid-template-columns:24px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #efe8dc;font-size:14px;line-height:1.55;color:#3a463c">
+                  <div style="width:14px;height:7px;border-radius:14px 14px 0 0;background:#cd9f5f;margin-top:7px"></div>
+                  <span>{{ i }}</span>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="CTA" style="background:#dfb36f;color:#010f03">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 48px;text-align:{{ ta }};flex-direction:{{ fdir }}">
+      <h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(32px,3.8vw,52px);line-height:1.08;max-width:680px;text-wrap:balance">Step one starts with a conversation.</h2>
+      <a href="Contact.dc.html" style="width:{{ bw }};box-sizing:border-box;text-align:center;white-space:nowrap;background:#010f03;color:#fff;font-size:14px;font-weight:500;padding:17px 52px;border-radius:2px" style-hover="background:#0b1d0f;color:#dfb36f">Book an assessment</a>
+    </div>
+  </section>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,320px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { w: window.innerWidth };
+  componentDidMount() { this.onR = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this.onR); }
+  componentWillUnmount() { window.removeEventListener('resize', this.onR); }
+  renderVals() {
+    const m = this.state.w < 600;
+    return {
+      ta: m ? 'center' : 'left', ai: m ? 'center' : 'flex-start', bw: m ? '90%' : 'auto', fdir: m ? 'column' : 'row',
+      steps: [
+        { n: '1', title: 'Assess', body: 'We visit your property, understand your goals and look at its location, layout and condition to estimate realistic earning potential.', out: ['An on-site visit', 'An earnings estimate', 'A management proposal'] },
+        { n: '2', title: 'Prepare', body: 'We get the property guest-ready: setup and styling guidance, photography direction, and listings written and launched across the platforms.', out: ['Readiness checklist', 'Professional listings', 'Pricing set for launch'] },
+        { n: '3', title: 'Host', body: 'Our team runs the day to day — guest messages, reservations, turnovers, inspections and rate adjustments — to a consistent standard.', out: ['Guest communication', 'Supervised housekeeping', 'Active pricing'] },
+        { n: '4', title: 'Report', body: 'You receive your payouts and a clear monthly report on occupancy, revenue, reviews and costs, with recommendations for what comes next.', out: ['Monthly performance report', 'Transparent costs', 'Next-step recommendations'] }
+      ],
+      rhythm: [
+        { when: 'Every booking', items: ['Guest messages and check-in support', 'Turnover clean and presentation', 'Post-stay inspection'] },
+        { when: 'Every week', items: ['Pricing and availability review', 'Quality and maintenance checks', 'Review responses'] },
+        { when: 'Every month', items: ['Owner performance report', 'Payout and cost summary', 'Recommendations'] }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
