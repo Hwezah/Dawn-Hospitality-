@@ -73,3 +73,23 @@ export const nextSteps = [
 
 export const propertyTypeOptions = ["Apartment", "House / villa", "Serviced unit", "Portfolio"] as const;
 export type PropertyTypeOption = (typeof propertyTypeOptions)[number];
+
+export const goals = [
+  { title: "Profitable investments", body: "We turn properties into well-managed short-term rentals that earn more, more consistently — and hold their value." },
+  { title: "Exceptional guest experiences", body: "Every guest should feel valued, welcomed, respected and genuinely cared for — from the first message to checkout." },
+  { title: "A stronger industry", body: "We are raising the standard of short-term rental management in Uganda and across East Africa." },
+] as const;
+
+export const values = [
+  { title: "Excellence", body: "Not simply meeting expectations, but consistently exceeding them." },
+  { title: "Attention to detail", body: "The small things — a clean turnover, a timely reply — that make a stay memorable." },
+  { title: "Professionalism", body: "Clear standards, clear reporting and a team that takes pride in its work." },
+  { title: "A personal touch", body: "Hospitality that feels genuine, so every interaction is meaningful." },
+] as const;
+
+/** Message from the Chief Executive Officer (supplied by the client). */
+export const ceoMessage = [
+  "At Dawn Hospitality, we believe that exceptional hospitality begins with an exceptional customer experience. Our philosophy is built on the understanding that every guest deserves more than just quality service; they deserve to feel valued, welcomed, respected, and genuinely cared for. We are committed to creating memorable experiences through excellence, attention to detail, professionalism, and a personal touch in everything we do. For us, hospitality is not simply about meeting expectations; it is about consistently exceeding them and making every interaction meaningful.",
+  "As we continue to grow, our commitment remains firmly rooted in delivering outstanding service, building lasting relationships, and creating experiences that inspire trust and loyalty. I believe that our people are our greatest strength and that a culture of excellence starts with every member of our team taking pride in what they do. At Dawn Hospitality, we strive to set a standard where every guest feels special, every experience tells a story, and every visit leaves a lasting impression.",
+  "Thank you for choosing Dawn Hospitality. We look forward to welcoming you and making every experience exceptional.",
+] as const;

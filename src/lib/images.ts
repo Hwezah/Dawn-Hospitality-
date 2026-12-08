@@ -13,7 +13,8 @@ export type ImageSlotId =
   | "type-house"
   | "type-serviced"
   | "type-portfolio"
-  | "contact-office";
+  | "contact-office"
+  | "ceo-portrait";
 
 export type ImageEntry = { src?: string; alt: string; placeholder: string };
 
@@ -27,5 +28,6 @@ export const images: Record<ImageSlotId, ImageEntry> = {
   "type-house": { alt: "A house or villa", placeholder: "House or villa photo" },
   "type-serviced": { alt: "A serviced unit", placeholder: "Serviced unit photo" },
   "type-portfolio": { alt: "A portfolio of properties", placeholder: "Portfolio photo" },
+  "ceo-portrait": { alt: "The Chief Executive Officer of Dawn Hospitality", placeholder: "Portrait of the CEO" },
   "contact-office": { alt: "AAA Complex, Bukoto–Kisaasi Road, Kampala", placeholder: "Map or photo of AAA Complex" },
 };

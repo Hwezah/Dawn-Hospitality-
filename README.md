@@ -18,7 +18,7 @@ Node 22 (see `.nvmrc`).
 
 ```
 src/
-  app/                 routes: / , /services, /approach, /owners, /contact (+ sitemap, robots, icons, OG image)
+  app/                 routes: / , /services, /approach, /owners, /about, /contact (+ sitemap, robots, icons, OG image)
   components/
     layout/            SiteHeader (sticky bar, hamburger, full-screen mobile menu), SiteFooter
     sections/          CtaBand, SectionHeading
@@ -42,12 +42,13 @@ Custom Tailwind breakpoints in `src/app/globals.css`:
 | `sm:` ≥ 600px | desktop alignment |
 | `nav:` > 860px | inline nav + "List your property" (hamburger below) |
 | `deco:` ≥ 900px | large decorative arch outlines |
+| `wide:` ≥ 1100px | header wordmark shown next to the D mark (861–1099px shows the mark only, so five nav links fit) |
 
 No button text wraps (`white-space: nowrap`); `overflow-x: hidden` on `html` and `body`.
 
 ## Photos
 
-No photography has been supplied yet, so every image area shows a branded placeholder. To add one, put the file in `public/images/` and set `src` for its id in `src/lib/images.ts` (ids: `hero-property`, `owners-interior`, `services-band`, `approach-arch`, `owners-hero`, `type-apartment`, `type-house`, `type-serviced`, `type-portfolio`, `contact-office`).
+No photography has been supplied yet, so every image area shows a branded placeholder. To add one, put the file in `public/images/` and set `src` for its id in `src/lib/images.ts` (ids: `hero-property`, `owners-interior`, `services-band`, `approach-arch`, `owners-hero`, `type-apartment`, `type-house`, `type-serviced`, `type-portfolio`, `contact-office`, `ceo-portrait`).
 
 To show the big logo mark instead of a photo in the home hero, set `heroVisual: "mark"` in `src/lib/site.ts`.
 

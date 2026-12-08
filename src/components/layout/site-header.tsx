@@ -24,7 +24,7 @@ export function SiteHeader() {
         <div className="shell flex items-center justify-between gap-6 py-4">
           <Link href="/" className="flex min-w-0 items-center gap-3" aria-label={`${site.name} — home`}>
             <LogoMark height={34} priority className="block shrink-0" />
-            <span className="whitespace-nowrap text-[clamp(12px,3.4vw,15px)] font-normal tracking-[clamp(2px,0.9vw,6px)] text-white">
+            <span className="whitespace-nowrap nav:hidden wide:inline text-[clamp(12px,3.4vw,15px)] font-normal tracking-[clamp(2px,0.9vw,6px)] text-white">
               DAWN HOSPITALITY
             </span>
           </Link>

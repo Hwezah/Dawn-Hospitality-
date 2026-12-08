@@ -24,8 +24,8 @@ export default function HomePage() {
               Your property, <em className="text-gold">professionally</em> hosted.
             </h1>
             <p className="m-0 max-w-[520px] self-center text-[clamp(15px,1.3vw,17px)] leading-[1.75] font-light text-pretty text-white/[0.78] sm:self-start">
-              We manage short-term rentals end to end — listings, guests, housekeeping, pricing and reporting — so owners
-              earn more and guests remember the stay.
+              We help property owners maximise the value and performance of their properties — managing listings, guests,
+              housekeeping, pricing and reporting end to end, with guest experiences people remember.
             </p>
             <ButtonPair className="pt-1.5">
               <ButtonLink href="/contact" variant="gold" layout="pair" className="px-12 py-4">
@@ -164,6 +164,9 @@ export default function HomePage() {
           <p className="m-0 font-serif text-[clamp(28px,3.4vw,44px)] leading-[1.25] font-normal text-balance">
             Building a stronger, more professional short-term rental industry in Uganda and across East Africa.
           </p>
+          <ButtonLink href="/about" variant="outline" layout="none" className="w-[90%] px-[46px] py-[15px] sm:w-auto">
+            About Dawn Hospitality
+          </ButtonLink>
         </div>
       </section>
 
