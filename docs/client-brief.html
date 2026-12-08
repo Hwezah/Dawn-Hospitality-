@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn Hospitality — website content request</title>
+<meta name="claude:search" content="A checklist of the content, files and answers needed from a short-term rental management company to finish its website, grouped into topics such as contact details, logo, photos, services and pricing. Each group and the whole list can be copied as plain text with one button, ready to paste into an email or WhatsApp. Styled in deep green and gold with a serif display face, like a hotel welcome letter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: courteous, clear, hospitality-grade — a note from the web team to the client.
+IDEA: a hotel welcome letter / guest card: a single letter page with a sun-arch crest.
+PICTURE: the letter itself with the brand's gold D mark and half-circle motif as section markers.
+COLOUR and TYPE: Dawn's own palette — deep green #010f03, gold #dfb36f, cream paper; Cormorant Garamond + Poppins.
+LAYOUT: one centred letter column, sticky copy bar, section links row, sections with their own Copy.
+*/
+:root{color-scheme:light dark;
+  --bg:light-dark(#f7f2ea,#010f03);--paper:light-dark(#ffffff,#0b1d0f);--ink:light-dark(#010f03,#f4efe6);
+  --muted:light-dark(#4a564c,rgba(244,239,230,.72));--line:light-dark(#e4dccd,rgba(223,179,111,.2));
+  --gold:#dfb36f;--accent:light-dark(#8a6530,#dfb36f);--chip:light-dark(#faf3e6,rgba(223,179,111,.1))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;font-weight:300;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,16px)}
+header.top{background:#010f03;color:#fff;border-bottom:1px solid rgba(223,179,111,.25)}
+.crest{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding-top:clamp(40px,7vw,72px);padding-bottom:clamp(36px,6vw,56px)}
+.crest img{width:64px;height:auto}
+.label{font-size:13px;letter-spacing:.12em;color:var(--gold)}
+h1{font:400 clamp(34px,5.4vw,52px)/1.05 'Cormorant Garamond',Georgia,serif;margin:0;text-wrap:balance}
+h1 em{color:var(--gold)}
+.crest p{margin:0;max-width:560px;color:rgba(255,255,255,.75)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.bar .hint{font-size:13px;color:var(--muted);flex:1 1 220px}
+button{font:500 14px Poppins,system-ui,sans-serif;cursor:pointer;border-radius:2px;min-height:44px;padding:0 22px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.primary{background:var(--gold);color:#010f03;border:1px solid var(--gold)}
+.primary:hover{background:#cd9f5f;border-color:#cd9f5f}
+.ghost{background:transparent;color:var(--accent);border:1px solid var(--line);min-height:40px;padding:0 16px;font-size:13px}
+.ghost:hover{border-color:var(--accent)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.copied{background:#0b1d0f!important;color:var(--gold)!important;border-color:var(--gold)!important}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:thin}
+nav.scroll a{flex:none;font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:2px}
+nav.scroll a:hover{color:var(--accent);border-color:var(--accent)}
+.letter{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);margin:24px 0 56px;padding:clamp(22px,5vw,52px)}
+.greet p{margin:0 0 12px;color:var(--muted)}
+.greet p:first-child{font:400 26px/1.2 'Cormorant Garamond',Georgia,serif;color:var(--ink)}
+.legend{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-top:6px}
+section.grp{border-top:1px solid var(--line);padding:28px 0 8px}
+.gh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.gh div{display:flex;align-items:center;gap:12px}
+.sun{width:22px;height:11px;border-radius:22px 22px 0 0;background:var(--gold);flex:none}
+h2{font:500 clamp(24px,3.4vw,30px)/1.15 'Cormorant Garamond',Georgia,serif;margin:0}
+.why{margin:0 0 10px;color:var(--muted);font-size:14px}
+ul.items{list-style:none;margin:0;padding:0}
+ul.items li{display:grid;grid-template-columns:18px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+ul.items li:last-child{border-bottom:0}
+ul.items li::before{content:"";width:10px;height:5px;border-radius:10px 10px 0 0;background:var(--accent);margin-top:11px}
+.pri{display:inline-block;font:500 12px/1.6 Poppins,system-ui,sans-serif;font-weight:500;color:var(--accent);background:var(--chip);border:1px solid var(--line);padding:1px 8px;border-radius:2px;margin-left:6px;white-space:nowrap;vertical-align:1px}
+.sign{border-top:1px solid var(--line);padding-top:24px;margin-top:20px;color:var(--muted)}
+.sign p{margin:0 0 8px}
+.foot{font-size:13px;color:var(--muted);text-align:center;padding:0 0 40px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#010f03;color:var(--gold);border:1px solid var(--gold);padding:10px 18px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s}
+#toast.on{opacity:1}
+@media(max-width:600px){.bar .hint{text-align:center}.bar .wrap{justify-content:center}.bar .primary{width:90%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap crest">
+    <img alt="Dawn Hospitality" src="data:image/webp;base64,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">
+    <span class="label">Website content request</span>
+    <h1>What we need to finish the <em>Dawn Hospitality</em> website</h1>
+    <p>A checklist for the Dawn Hospitality team. Copy it all, or one topic at a time, and paste it into an email or WhatsApp.</p>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <span class="hint">Copies as plain text, numbered and ready to send.</span>
+    <button class="primary" id="copyAll" type="button">Copy the whole list</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <nav class="scroll" id="toc" aria-label="Topics"></nav>
+  <article class="letter" id="letter">
+    <div class="greet">
+      <p>Hello Dawn Hospitality team,</p>
+      <p id="intro"></p>
+      <p class="legend"><span class="pri">Before launch</span> marks what we need before the site goes live. Everything else can follow.</p>
+    </div>
+    <div id="groups"></div>
+    <div class="sign" id="outro"></div>
+  </article>
+  <p class="foot">Nothing here will be published until you've confirmed it.</p>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const intro = "Thank you for the company description and the CEO's message. They're already on the new site, on a new About page. To finish the website and make sure everything on it is accurate, could you send us the information below?";
+const outro = [
+  "You can send files by WhatsApp, by email, or in a shared Google Drive or Dropbox folder, whichever is easiest. Answers in a reply are perfect; there's no need for a formal document.",
+  "Thank you!"
+];
+const P = "Before launch";
+const groups = [
+  { id:"contact", t:"Contact details and location", p:true, why:"So owners can reach you straight away.", items:[
+    "Main phone number, and whether it's on WhatsApp",
+    "Email address for enquiries, and the address that should receive website form submissions",
+    "Office opening days and hours",
+    "A Google Maps link or pin for AAA Complex, so we can show a map on the Contact page",
+    "Links to your social media accounts (Instagram, Facebook, LinkedIn, TikTok, X or others)",
+    "The web address you'd like (for example dawnhospitality.co.ug). Do you already own a domain? If so, who manages it?"
+  ]},
+  { id:"brand", t:"Logo and brand", p:true, why:"The site currently uses a logo cut from the brand PDF. An original file will look sharper.", items:[
+    "The logo as a vector file (SVG, AI, EPS or PDF)",
+    "Any other logo versions: full logo with the name, white, or single colour",
+    "Confirmation that the colours and fonts in the brand PDF are final",
+    "A tagline or slogan, if you have one"
+  ]},
+  { id:"photos", t:"Photography", p:true, why:"Every image area on the site is a placeholder right now. Photos make the biggest difference to how the site feels.", items:[
+    "A hero photo of one of your best managed properties: an exterior or a bright living area (needed before launch)",
+    "Interior photos: living rooms, bedrooms, kitchens, bathrooms and styled details",
+    "One photo of each property type you manage: an apartment, a house or villa, a serviced unit, and a group of units (portfolio)",
+    "The team at work: a turnover clean, a check-in, an inspection",
+    "A photo of the office or AAA Complex",
+    "A portrait of the CEO for the About page",
+    "One wide (landscape) photo for the Services page",
+    "Please send the largest files you have (at least 2000 pixels on the long side), and confirm we have permission to use them, including the owners' consent for photos of their homes"
+  ]},
+  { id:"ceo", t:"The CEO's message", p:true, why:"The message is on the About page, signed 'Chief Executive Officer'.", items:[
+    "The CEO's full name, and the title to show under the message",
+    "Confirmation that we may publish the message as it is, or any edits",
+    "Optional: a scanned signature",
+    "The message speaks mainly to guests, while most of the site speaks to property owners. Would the CEO like to add a line or two for owners?"
+  ]},
+  { id:"services", t:"Services, pricing and terms", p:true, why:"These are the first questions owners ask. Clear answers on the site bring in better enquiries.", items:[
+    "Please check the eight services (property management, listing optimisation, guest communication and reservations, housekeeping supervision, quality control, pricing and occupancy optimisation, digital marketing, performance reporting). Is anything missing, such as furnishing and setup, interior styling, airport pick-ups or concierge?",
+    "How you charge: a percentage of booking revenue, a fixed monthly fee, or both? Should prices appear on the site, or be 'on request'?",
+    "Is there a setup or onboarding fee?",
+    "Is the first property assessment free?",
+    "The minimum contract length and the notice period",
+    "Who pays for cleaning, linen, supplies and repairs, and how these are charged",
+    "How and when owners are paid: how often, in which currency, and by bank or mobile money",
+    "The areas you cover: which Kampala neighbourhoods, and other towns (Entebbe, Jinja, Mbarara…) or other East African countries",
+    "What a property needs before you take it on (furnished, a minimum standard, Wi-Fi, security)",
+    "The usual time from first contact to first booking"
+  ]},
+  { id:"proof", t:"Results and reviews", p:false, why:"Real results build trust with owners. We will only publish figures, reviews or quotes that you've given us and approved.", items:[
+    "How many properties you manage, how many nights you've hosted, and when you started",
+    "Your average guest rating, and any badges such as Airbnb Superhost or Booking.com Preferred Partner",
+    "Two or three short quotes from property owners, with their name (or first name) and permission to publish",
+    "Guest reviews you'd like to feature, with links or screenshots",
+    "Links to your live listings on Airbnb, Booking.com and Vrbo",
+    "A sample monthly owner report with private details removed, so the report on the site matches the real one",
+    "Before-and-after photos of a property you prepared"
+  ]},
+  { id:"team", t:"Company and team", p:false, why:"For the About page.", items:[
+    "The story of how and why Dawn Hospitality started, in a few sentences",
+    "Team members you'd like to feature: name, role, photo and a one-line bio",
+    "Registrations and licences you'd like to show, such as company registration or Uganda Tourism Board registration",
+    "Partners, associations or memberships"
+  ]},
+  { id:"guests", t:"Guests", p:false, why:"The site is written for property owners at the moment.", items:[
+    "Should the site also speak to guests, for example a page of your properties with booking links, or direct booking?",
+    "If yes: which properties, their photos, and the booking link for each",
+    "A separate guest contact number or check-in information, if you have one"
+  ]},
+  { id:"form", t:"The enquiry form", p:true, why:"The Contact page has a form for property assessments.", items:[
+    "The form currently asks for name, phone or email, property type, location and notes. Should we add anything, such as the number of bedrooms, whether it's furnished, or whether it's already listed?",
+    "After someone sends the form, the site says 'We'll be in touch within one working day'. Is that right?",
+    "Who should receive an email each time the form is sent?"
+  ]},
+  { id:"legal", t:"Legal and admin", p:false, why:"Standard items for a business website in Uganda.", items:[
+    "The company's registered legal name and registration number for the footer",
+    "Do you have a privacy policy? If not, we can prepare a draft for your review, as the form collects personal details",
+    "May we set up Google Analytics and Google Search Console, and is there a Google Business Profile for the office?",
+    "Who should hold the logins for the domain, hosting and analytics?"
+  ]},
+  { id:"faq", t:"Owner questions", p:false, why:"We'd like to add a short FAQ for owners.", items:[
+    "The five to ten questions owners ask you most often, with your usual answers"
+  ]}
+];
+
+const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('intro').textContent = intro;
+document.getElementById('outro').innerHTML = outro.map(p => '<p>' + esc(p) + '</p>').join('');
+document.getElementById('toc').innerHTML = groups.map((g, i) => '<a href="#' + g.id + '">' + (i + 1) + '. ' + esc(g.t) + '</a>').join('');
+document.getElementById('groups').innerHTML = groups.map((g, i) =>
+  '<section class="grp" id="' + g.id + '" aria-labelledby="h-' + g.id + '">' +
+  '<div class="gh"><div><span class="sun" aria-hidden="true"></span><h2 id="h-' + g.id + '">' + (i + 1) + '. ' + esc(g.t) +
+  (g.p ? ' <span class="pri">' + P + '</span>' : '') + '</h2></div>' +
+  '<button class="ghost" type="button" data-copy="' + i + '">Copy this topic</button></div>' +
+  '<p class="why">' + esc(g.why) + '</p>' +
+  '<ul class="items">' + g.items.map(t => '<li><span>' + esc(t) + '</span></li>').join('') + '</ul></section>'
+).join('');
+
+const groupText = (g, i) => (i + 1) + '. ' + g.t.toUpperCase() + (g.p ? ' [' + P + ']' : '') + '\n' + g.why + '\n' + g.items.map(t => '   - ' + t).join('\n');
+const allText = () => [
+  'DAWN HOSPITALITY WEBSITE: WHAT WE NEED',
+  'Hello Dawn Hospitality team,',
+  intro,
+  '[' + P + '] marks what we need before the site goes live. Everything else can follow.',
+  groups.map(groupText).join('\n\n'),
+  outro.join('\n\n')
+].join('\n\n');
+
+const toast = document.getElementById('toast');
+let tt;
+function say(msg){ toast.textContent = msg; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 2200); }
+async function copy(text, btn, label){
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (_) {}
+    ta.remove();
+    if (!ok) { say('Copy was blocked by the browser. Select the text and copy it by hand.'); return; }
+  }
+  const old = btn.textContent; btn.textContent = 'Copied'; btn.classList.add('copied');
+  say(label + ' copied, ready to paste');
+  setTimeout(() => { btn.textContent = old; btn.classList.remove('copied'); }, 1800);
+}
+document.getElementById('copyAll').addEventListener('click', e => copy(allText(), e.currentTarget, 'The whole list'));
+document.getElementById('groups').addEventListener('click', e => {
+  const b = e.target.closest('[data-copy]'); if (!b) return;
+  const i = +b.dataset.copy; copy(groupText(groups[i], i), b, 'Topic ' + (i + 1));
+});
+}
+</script>
+</body>
+</html>
